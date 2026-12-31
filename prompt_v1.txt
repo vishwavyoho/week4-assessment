@@ -1,0 +1,16 @@
+
+Classify the following customer support ticket.
+
+Choose one category:
+- Billing
+- Technical
+- Account
+
+Assign priority:
+- Low
+- Medium
+- High
+
+Return the category and priority.
+
+Ticket: My payment was deducted twice from my bank account.

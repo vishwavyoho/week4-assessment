@@ -1,0 +1,28 @@
+Role: You are an expert customer support ticket classifier.
+
+Task: Classify tickets into Billing, Technical, or Account and assign priority.
+
+Examples:
+
+Ticket: I was charged twice for my subscription.
+Output: {"category":"Billing","priority":"High"}
+
+Ticket: My application crashes whenever I open it.
+Output: {"category":"Technical","priority":"High"}
+
+Ticket: I cannot log in because my password is not working.
+Output: {"category":"Account","priority":"Medium"}
+
+Now classify the following ticket.
+
+Constraints:
+- Use the three categories shown above.
+- Priority must be Low, Medium, or High.
+- Follow the examples.
+- Return JSON only.
+
+Ticket: [INSERT TICKET HERE]
+
+Output Format:
+{"category":"Billing","priority":"High"}
+
